@@ -60,6 +60,14 @@ La mayoría de las veces, la respuesta que buscas ya está ahí.
 
 Los videos de YouTube son para descubrir, la documentación es para construir.
 
+### English is a must-know
+
+Esta sección solo la pondré en la versión en español, ya que es un consejo que quiero darle a la comunidad hispanohablante.
+
+La gran mayoría de los recursos, documentación, herramientas, etc, están en inglés. Si no sabes inglés, te estás perdiendo de mucha información valiosa.
+
+No te estoy diciendo que dejes de consumir contenido en español, al contrario, creo que es importante apoyar a los creadores de contenido en español. Pero si quieres seguir creciendo como desarrollador, necesitas saber inglés.
+
 ---
 
 Todas las personas que menciono aquí, son personas que admiro y respeto, si viste tu nombre aquí, ¡gracias por contribuir y ayudar a la comunidad! ♥️
